@@ -1,0 +1,21 @@
+# Only include the SDK client code
+include LICENSE
+include README.md
+recursive-include src/zubbl *.py
+
+# Exclude everything else from the PyPI package
+prune src/api
+prune src/db
+prune src/worker
+prune tests
+prune scripts
+prune docs
+prune k8s
+prune edge
+prune infra
+prune .github
+global-exclude *.pyc
+global-exclude __pycache__
+global-exclude .env*
+global-exclude docker-compose*
+global-exclude Dockerfile*
