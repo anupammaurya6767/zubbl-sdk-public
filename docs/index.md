@@ -83,7 +83,7 @@ graph LR
 
 ## Links
 
-- [:material-web: Website](https://zubbl.tech)
-- [:material-view-dashboard: Dashboard](https://app.zubbl.tech)
+- [:material-web: Website](https://zubbl.in)
+- [:material-view-dashboard: Dashboard](https://app.zubbl.in)
 - [:material-book: Full Example](guides/example.md)
 - [:material-github: GitHub](https://github.com/zubbl/zubbl)

@@ -4,7 +4,7 @@ Get Zubbl running in your project in under 5 minutes.
 
 ## 1. Get Your API Key
 
-Sign up at [app.zubbl.tech](https://app.zubbl.tech) and save the API key shown after registration.
+Sign up at [app.zubbl.in](https://app.zubbl.in) and save the API key shown after registration.
 
 ## 2. Install
 
@@ -19,7 +19,7 @@ from zubbl import ZubblClient
 
 zubbl = ZubblClient(
     api_key="zubbl_YOUR_KEY",
-    base_url="https://api.zubbl.tech",
+    base_url="https://api.zubbl.in",
 )
 
 # Wrap any callable — Zubbl handles everything automatically
@@ -34,7 +34,7 @@ from zubbl import ZubblClient
 
 zubbl = ZubblClient(
     api_key="zubbl_YOUR_KEY",
-    base_url="https://api.zubbl.tech",
+    base_url="https://api.zubbl.in",
 )
 
 # Before task — get policy recommendations
@@ -88,7 +88,7 @@ print(f"Credits remaining: {usage.credits_remaining}")
 print(f"Success rate: {usage.task_success_rate:.1%}")
 ```
 
-Or visit [app.zubbl.tech](https://app.zubbl.tech) to see everything visually.
+Or visit [app.zubbl.in](https://app.zubbl.in) to see everything visually.
 
 ## What Happens Behind the Scenes
 

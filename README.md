@@ -47,9 +47,9 @@ result = smart_agent.run("Complete this task")
 
 ## Links
 
-- [Documentation](https://docs.zubbl.tech)
-- [Dashboard](https://app.zubbl.tech)
-- [Website](https://zubbl.tech)
+- [Documentation](https://docs.zubbl.in)
+- [Dashboard](https://app.zubbl.in)
+- [Website](https://zubbl.in)
 - [PyPI](https://pypi.org/project/zubbl-sdk/)
 - [Discord](https://discord.gg/68cCeavPVK)
 

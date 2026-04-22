@@ -9,7 +9,7 @@ from zubbl import ZubblClient
 
 zubbl = ZubblClient(
     api_key="zubbl_YOUR_KEY",
-    base_url="https://api.zubbl.tech",  # default
+    base_url="https://api.zubbl.in",  # default
     timeout=30,                          # request timeout in seconds
     max_retries=3,                       # retry on transient failures
     rl_mode="cloud",                     # "local" | "cloud" | "hybrid"

@@ -19,8 +19,8 @@ from zubbl import ZubblClient
 
 # 1. Initialize
 zubbl = ZubblClient(
-    api_key="zubbl_YOUR_TENANT_YOUR_SECRET",  # Get from https://app.zubbl.tech
-    base_url="https://api.zubbl.tech",
+    api_key="zubbl_YOUR_TENANT_YOUR_SECRET",  # Get from https://app.zubbl.in
+    base_url="https://api.zubbl.in",
 )
 
 # 2. Check usage
@@ -97,7 +97,7 @@ print(f"Failures seen: {stats['total_failures_seen']}")
 print(f"Auto-recovered: {stats['total_auto_recovered']}")
 
 
-print("\nDone! Check your dashboard at https://app.zubbl.tech")
+print("\nDone! Check your dashboard at https://app.zubbl.in")
 ```
 
 ## Wrap an Existing Agent (Even Simpler)
